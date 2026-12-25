@@ -1,8 +1,8 @@
-# Hi there! 👋 I'm Marija
+# Hi there! I'm Marija
 
 ### IT Engineer | Master's Student | Web Developer
 
-💻 Passionate about software development, web technologies, and building practical digital solutions.
+Passionate about software development, web technologies, and building practical digital solutions.
 
 I'm currently pursuing my Master's degree in **Information Technology** at ITS, Serbia.
 
@@ -10,7 +10,7 @@ I enjoy learning new technologies, solving problems, and turning ideas into func
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -45,7 +45,7 @@ I enjoy learning new technologies, solving problems, and turning ideas into func
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Description | Technologies |
 |---|---|---|
@@ -57,7 +57,7 @@ I enjoy learning new technologies, solving problems, and turning ideas into func
 
 ---
 
-## 🎓 Education
+## Education
 
 **Master's Degree in Information Technology**  
 ITS – Higher Education Institution, Serbia *(In progress)*
@@ -67,7 +67,7 @@ ITS – Higher Education Institution, Serbia | 2025
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=saakovicc&show_icons=true&theme=tokyonight&hide_border=true)
 
@@ -75,7 +75,7 @@ ITS – Higher Education Institution, Serbia | 2025
 
 ---
 
-## 🌱 Currently Exploring
+## Currently Exploring
 
 - Backend development and API design
 - Artificial Intelligence and Machine Learning
@@ -84,7 +84,7 @@ ITS – Higher Education Institution, Serbia | 2025
 
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
 📧 **Email:** [webdesignmarija@gmail.com](mailto:webdesignmarija@gmail.com)  
 💻 **GitHub:** [github.com/saakovicc](https://github.com/saakovicc)
